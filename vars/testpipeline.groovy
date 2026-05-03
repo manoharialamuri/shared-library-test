@@ -10,9 +10,8 @@ def call(map configMap) {
                 steps {
                     script{
                         sh """
-                            echo "Building"
-                            echo $COURSE
-                            sleep 10 
+                            echo "project: ${configMap.project}"
+                            
                         """
                     }
                 }
